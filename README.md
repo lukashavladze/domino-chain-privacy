@@ -1,2 +1,2 @@
 # domino-chain-privacy
-Public privacy policy for Domino Chain
+Public privacy policy for Domino Maze
